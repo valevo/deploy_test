@@ -1,0 +1,277 @@
+main {
+    height: 100%;
+    display: flex;
+}
+
+/* main > * {
+    margin: 1%;
+    padding: 5%;
+} */
+
+
+#loading {
+  color: red;
+  font-style: italic;
+}
+
+
+h3 {
+  /* border-bottom: 1px dashed black; */
+  text-decoration: underline;
+  
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+
+[popover] {
+  animation: fadeIn 0.3s ease-in;
+  width: 50%;
+  text-align: center;
+  background-color: #ccccff;
+}
+
+[popover]::backdrop {
+  backdrop-filter: brightness(80%) blur(10px);
+  pointer-events: none;
+}
+
+
+
+#lhs {
+    margin: 1%;
+    margin-right: 1%;
+    background-color: #ccccff;
+    flex: 70%;
+    height: 100%;
+    padding: 1%;
+    overflow: scroll;
+    /* border: 2px solid grey; */
+}
+
+#rhs {
+    margin-left: 1%;
+    background-color: white;
+    /* border: 2px solid grey; */
+    flex: 40%;
+}
+
+/* #basic-info h3 {
+  padding-right: 10%;
+}
+
+
+
+#basic-info div {
+  width: 60%;
+  display: flex;
+  
+}
+
+#basic-info div * {
+  flex: 10%;
+  /* margin-right: 5%; */
+/* }  */
+
+
+
+.ra-form {
+    margin-top: 5%;
+    margin-bottom: 5%;
+    display: inline-grid;
+    grid-template-columns: max-content 1fr;
+    row-gap: 14px;
+    column-gap: 14px;
+    align-items: center;
+    font-family: system-ui, sans-serif;
+  }
+
+  /* lets each row's children become direct items of the parent grid,
+     so label + field land in the two columns instead of stacking */
+  .ra-row {
+    display: contents;
+  }
+
+  .ra-form h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: none;
+    font-variant: small-caps;
+    text-align: left;
+    justify-self: start;
+  }
+
+  .ra-form select,
+  .ra-form input[type="text"] {
+    padding: 6px 8px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+
+  .ra-title-extra {
+    grid-column: 2;
+  }
+
+  .ra-title-hint {
+    font-size: 12px;
+    color: #888;
+    margin: 4px 0 0;
+  }
+
+  .ra-buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 8px;
+  }
+
+  .ra-buttons button {
+    padding: 6px 14px;
+    font-size: 14px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    background: #f5f5f5;
+    cursor: pointer;
+  }
+
+  .ra-buttons button:hover {
+    background: #ebebeb;
+  }
+
+
+
+
+
+hr { 
+  background-color: black; 
+  height: 1px; 
+  border: 0; 
+  margin-top: 7%;
+  margin-bottom: 3%;
+}
+
+
+
+
+
+.mde {
+  width:80%;
+  border:1px solid #c0c0c0;
+
+}
+
+
+.text-box {
+  height: 130px;
+  width: 80%;
+  overflow-y: scroll;
+  resize: both;
+  background-color: white;
+  backdrop-filter: brightness(95%);
+}
+
+#main-text {
+  background-color: white;
+  /* backdrop-filter: brightness(95%); */
+
+  height: 250px;
+}
+
+/* #main-text-container {
+  
+} */
+
+textarea {
+  display: flex;
+  height: 100px; 
+  overflow-y:scroll; 
+  resize: none;
+}
+
+
+
+#activity-period {
+  /* margin: 5%; */
+  margin-top: 5%;
+  margin-bottom: 5%;
+}
+
+
+#form-footer {
+  /* border-top: 1px solid black; */
+  margin-top: 2%;
+  display: flex;
+  width: 50%;
+}
+
+#preview-button {
+  flex: 50%;
+}
+#submit {
+  flex: 50%;
+}
+
+.submit-button {
+  background-color: inherit;
+  float: left;
+  border: none; 
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  /* transition: 0.1s; */
+  /* transition: border-color 1s ease;   */
+  font-size: 20;
+  margin:1px;
+  backdrop-filter: brightness(95%);
+}
+
+
+
+.section > div {
+  
+  margin: 5%;
+  margin-left: 2%;
+}
+
+
+
+
+.edit-history-card {
+  /* background: #fff; */
+  /* border: 1px solid #e2e2e2; */
+  /* border-radius: 12px; */
+  /* padding: 1.5rem; */
+}
+
+.edit-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem 1.25rem;
+  align-items: end; /* keeps button bottom-aligned with inputs */
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.field input,
+.field select,
+.field button {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
